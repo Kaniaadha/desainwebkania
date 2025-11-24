@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PTIK FKIP UNS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: black;
+      margin: 40px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: bold;
+      color: black;
+    }
+
+    p {
+      font-size: 16px;
+      text-align: justify;
+    }
+
+    .highlight {
+      color: red;
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 8px 16px;
+      font-size: 14px;
+      background-color: #e9e9e9;
+      border: 1px solid #999;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #d3d3d3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>PTIK FKIP UNS</h1>
+
+  <p id="teks">
+    The Faculty of Teacher Training and Education, Sebelas Maret University, Surakarta
+    is an Educational Personnel Education Institution (LPTK) which has 24 study
+    programs in 6 majors. Each study program has its own characteristics in producing
+    superior, strong and intelligent educational staff.
+    <br><br>
+    The Informatics and Computer Technology Education (PTIK) study program is planned
+    to take shelter in the management of the Engineering and Vocational Education (PTK)
+    department. This placement revises our previous statement, where the PTIK study
+    program is under the P.MIPA department. PTIK is a study program that will produce
+    graduates who are prioritized to teach in vocational/vocational programs. So, it would
+    be better if PTIK was under the PTK department which oversees vocational programs
+    such as Building Engineering Education, and Mechanical Engineering Education. To
+    meet the needs of lecturers in the field of information technology that cannot be met
+    by the PTK department, PTIK will conduct resource sharing with the mathematics study program.
+  </p>
+
+  <button onclick="toggleHighlight()">Highlight Paragraph</button>
+
+  <script>
+  let highlighted = false;
+  const teksElement = document.getElementById("teks");
+  const originalText = teksElement.innerHTML;
+
+  function toggleHighlight() {
+    if (!highlighted) {
+      let teks = originalText;
+
+      teks = teks.replace(
+        "Faculty of Teacher Training and Education",
+        '<span class="highlight">Faculty of Teacher Training and Education</span>'
+      );
+
+      teks = teks.replace(
+        "Sebelas Maret University",
+        '<span class="highlight">Sebelas Maret University</span>'
+      );
+
+      teks = teks.replace(
+        "Educational Personnel Education Institution (LPTK)",
+        '<span class="highlight">Educational Personnel Education Institution (LPTK)</span>'
+      );
+
+      teks = teks.replace(
+        "superior, strong and intelligent educational staff",
+        '<span class="highlight">superior, strong and intelligent educational staff</span>'
+      );
+
+      teks = teks.replace(
+        "Informatics and Computer Technology Education (PTIK)",
+        '<span class="highlight">Informatics and Computer Technology Education (PTIK)</span>'
+      );
+
+      teks = teks.replace(
+        "Engineering and Vocational Education (PTK)",
+        '<span class="highlight">Engineering and Vocational Education (PTK)</span>'
+      );
+
+      teks = teks.replace(
+        "prioritized to teach in vocational/vocational programs",
+        '<span class="highlight">prioritized to teach in vocational/vocational programs</span>'
+      );
+
+      teks = teks.replace(
+        "Building Engineering Education",
+        '<span class="highlight">Building Engineering Education</span>'
+      );
+
+      teks = teks.replace(
+        "Mechanical Engineering Education",
+        '<span class="highlight">Mechanical Engineering Education</span>'
+      );
+
+      teks = teks.replace(
+        "resource sharing with the mathematics study program",
+        '<span class="highlight">resource sharing with the mathematics study program</span>'
+      );
+
+      teksElement.innerHTML = teks;
+      highlighted = true;
+    } else {
+      teksElement.innerHTML = originalText;
+      highlighted = false;
+    }
+  }
+</script>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Latihan 1b - Logo UNS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+             background-color: rgb(255, 218, 239);
+        }
+        .uns-logo {
+            display: none;
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media only screen and (min-width: 1024px) {
+            body{
+                background-color: rgb(211, 232, 253);
+            }
+            .uns-logo {
+                display: block;
+                width: 250px; 
+                margin: 20px 0;
+                text-align: left;
+            }
+        }
+
+        h3 {
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h3>Logo UNS hanya muncul jika layar &gt; 1024px</h3>
+
+    <img src="logouns.png" 
+         alt="Logo UNS" class="uns-logo">
+
+    <p>Coba ubah ukuran jendela browser untuk melihat efek media query.</p>
+</body>
+</html>

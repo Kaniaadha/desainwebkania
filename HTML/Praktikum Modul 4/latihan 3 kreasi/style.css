@@ -1,0 +1,202 @@
+/* Wrapper */
+#wrap {
+    width: 1000px;
+    margin: 0 auto;
+    background-color: #fff0f5; /* pink pastel */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+#header {
+    background: linear-gradient(135deg, #f8c8dc, #ffe4ec);
+    border-bottom-right-radius: 50px;
+    width: 730px;
+    height: 300px;
+    margin: auto;
+    float: right;
+    box-shadow: 0 0 10px rgba(0,0,0,.15);
+}
+
+#judul {
+    font-size: 42px;
+    text-align: right;
+    padding: 200px 40px 0 0;
+    font-family: 'Playfair Display', serif;
+}
+
+#judul a {
+    color: #a64d79;
+    text-decoration: none;
+}
+
+#judul a:hover {
+    color: #d36ba6;
+}
+
+.desc {
+    font-size: 22px;
+    color: #a64d79;
+    text-align: right;
+    padding: 0 40px 0 0;
+}
+
+/* Menu */
+#menu ul {
+    float: right;
+    background: #f8c8dc;
+    padding: 0;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+    list-style: none;
+    width: 730px;
+    border-radius: 8px;
+}
+
+#menu ul:after {
+    content: "";
+    clear: both;
+    display: block;
+}
+
+#menu ul li {
+    float: left;
+}
+
+#menu ul li a {
+    display: block;
+    color: #a64d79;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#menu ul li:hover {
+    background: #ffe4ec;
+}
+
+#menu ul li a:hover {
+    color: #d36ba6;
+}
+
+/* Dropdown */
+#menu ul ul {
+    background: #ffe4ec;
+    position: absolute;
+    padding: 0;
+    top: 100%;
+    display: none;
+    border-radius: 0 0 10px 10px;
+}
+
+#menu ul li:hover > ul {
+    display: block;
+}
+
+#menu ul ul li {
+    float: none;
+    position: relative;
+}
+
+#menu ul ul li a {
+    padding: 10px 25px;
+    color: #a64d79;
+}
+
+/* Sidebar */
+#kiri {
+    border-top-left-radius: 50px;
+    background-color: white;
+    width: 250px;
+    float: left;
+    margin: 0 0 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,.15);
+    list-style: none;
+}
+
+#kiri ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* ini menghilangkan dot/bullet */
+}
+
+
+#kiri h2 {
+    margin: 0;
+    padding: 10px;
+    color: white;
+    font-size: 18px;
+    background: #f8c8dc;
+    text-align: center;
+    border-top-left-radius: 50px;
+}
+
+#kiri a {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #a64d79;
+    border-bottom: 1px dotted #f8c8dc;
+    transition: 0.3s;
+}
+
+#kiri a:hover {
+    background: #ffe4ec;
+    color: #d36ba6;
+}
+
+#kiri img {
+    display: block;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 15px;
+}
+
+/* Konten */
+#konten {
+    background-color: white;
+    width: 690px;
+    float: right;
+    margin: 0 0 20px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,.15);
+    border-radius: 15px;
+}
+
+.posttitle {
+    font-size: 26px;
+    font-family: 'Playfair Display', serif;
+    color: #a64d79;
+    margin-bottom: 10px;
+}
+
+.post {
+    margin: 10px 0;
+    text-align: justify;
+    color: #444;
+}
+
+#konten img {
+    width: 30%;
+    border-radius: 12px;
+    margin: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+#konten img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+#footer {
+    background-color: #f8c8dc;
+    padding: 20px 0;
+    width: 1000px;
+    clear: both;
+    text-align: center;
+    color: #a64d79;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    font-size: 14px;
+}

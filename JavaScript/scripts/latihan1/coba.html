@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan 1 - Kalkulator Sederhana</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9ee0, #a4d0ff);
+      text-align: center;
+      padding-top: 70px;
+      color: #222;
+    }
+    input {
+      margin: 10px;
+      padding: 8px;
+      font-size: 16px;
+      width: 100px;
+    }
+    button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    h2 { color: #ffffff; }
+  </style>
+</head>
+<body>
+  <h2>Kalkulator</h2>
+  <input type="number" id="num1" placeholder="Angka 1">
+  <input type="number" id="num2" placeholder="Angka 2"><br>
+
+  <button onclick="hitung('+')">+</button>
+  <button onclick="hitung('-')">-</button>
+  <button onclick="hitung('*')">×</button>
+  <button onclick="hitung('/')">÷</button>
+
+  <h3>Hasil: <span id="hasil">0</span></h3>
+
+  <script>
+    function hitung(operator) {
+      var a = parseFloat(document.getElementById("num1").value);
+      var b = parseFloat(document.getElementById("num2").value);
+      var hasil;
+
+      switch (operator) {
+        case '+': hasil = a + b; break;
+        case '-': hasil = a - b; break;
+        case '*': hasil = a * b; break;
+        case '/': hasil = b !== 0 ? a / b : "Tidak bisa dibagi 0"; break;
+        default: hasil = "Error";
+      }
+
+      document.getElementById("hasil").innerHTML = hasil;
+    }
+  </script>
+</body>
+</html>

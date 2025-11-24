@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan1 - Kalkulator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9ee0, #a4d0ff);
+      text-align: center;
+      padding-top: 70px;
+      color: #222;
+    }
+
+    .kalkulator {
+      background: rgb(255, 237, 237);
+      border-radius: 15px;
+      width: 350px;
+      margin: auto;
+      padding: 25px;
+      box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+    }
+
+    input[type="number"] {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+    }
+
+    button {
+      margin: 6px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      background-color: #84a4ee;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    #hasil {
+      font-weight: bold;
+      font-size: 18px;
+      margin-top: 15px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="kalkulator">
+    <h1>Kalkulator</h1>
+    
+    <input type="number" id="angka1" placeholder="Masukkan angka pertama"><br>
+    <input type="number" id="angka2" placeholder="Masukkan angka kedua"><br>
+
+    <button onclick="hitung('tambah')">+</button>
+    <button onclick="hitung('kurang')">-</button>
+    <button onclick="hitung('kali')">×</button>
+    <button onclick="hitung('bagi')">÷</button>
+
+    <p id="hasil">Hasil: </p>
+  </div>
+
+  <script>
+    
+    function hitung(operator) {
+            let a = parseFloat(document.getElementById("angka1").value);
+      let b = parseFloat(document.getElementById("angka2").value);
+      let hasil = 0;
+
+     
+      if (isNaN(a) || isNaN(b)) {
+        document.getElementById("hasil").innerHTML = "⚠️ Masukkan dua angka terlebih dahulu!";
+        return;
+      }
+
+     
+      switch (operator) {
+        case 'tambah':
+          hasil = a + b;
+          break;
+        case 'kurang':
+          hasil = a - b;
+          break;
+        case 'kali':
+          hasil = a * b;
+          break;
+        case 'bagi':
+          if (b === 0) {
+            document.getElementById("hasil").innerHTML = "❌ Tidak bisa dibagi dengan nol!";
+            return;
+          }
+          hasil = a / b;
+          break;
+      }
+
+      
+      document.getElementById("hasil").innerHTML = "Hasil: " + hasil;
+    }
+  </script>
+</body>
+</html>
